@@ -890,7 +890,7 @@ MonoBehaviour:
   picture: {fileID: 1943766762}
   nameText: {fileID: 2042472241}
   bodyText: {fileID: 1297143533}
-  nextScene: PlayScene_0 1
+  nextScene: Stage0
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
