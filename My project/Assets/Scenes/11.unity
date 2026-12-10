@@ -157,7 +157,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
+  m_Sprite: {fileID: 0}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -193,9 +193,9 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: 0, y: 260}
-  m_SizeDelta: {x: -80, y: 260}
-  m_Pivot: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 400}
+  m_Pivot: {x: 0.5, y: 0}
 --- !u!1 &1297143531
 GameObject:
   m_ObjectHideFlags: 0
@@ -228,10 +228,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 709637147}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: -25}
-  m_SizeDelta: {x: -60, y: -110}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 197, y: -54}
+  m_SizeDelta: {x: 1860, y: 290}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1297143533
 MonoBehaviour:
@@ -287,7 +287,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
+  m_HorizontalAlignment: 2
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -319,7 +319,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: 0, z: 382.51294, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -879,14 +879,29 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Cutscene
   lines:
   - speaker: 
-    text: "\uBE5B\uC774 \uB09C\uB2E4 \uBC18\uC9DD"
-    portrait: {fileID: -5053287436955222781, guid: 0b08460751a40084b814a17171c0ca8b, type: 3}
+    text: "\uC544\uC8FC \uBA3C \uC61B\uB0A0, \uC138\uC0C1\uC5D0\uB294 \uC544\uBB34\uAC83\uB3C4
+      \uC874\uC7AC\uD558\uC9C0 \uC54A\uC558\uC2B5\uB2C8\uB2E4.\n"
+    portrait: {fileID: -5510140305208359486, guid: ea5be1cbf399c88409579f99f8a89aae, type: 3}
   - speaker: 
-    text: "\uC544\uB2CC\uAC70\uAC19\uB2E4"
-    portrait: {fileID: 0}
+    text: "\uC774\uC57C\uAE30\uC758 \uC2E0\uC740 \uC0C8\uD558\uC580 \uCC45\uC744
+      \uD3BC\uCE58\uACE0 \uAC80\uC740 \uC789\uD06C\uB85C \uC138\uC0C1\uC758 \uC774\uC57C\uAE30\uB97C
+      \uC368 \uB0B4\uB824\uAC14\uC2B5\uB2C8\uB2E4."
+    portrait: {fileID: -4268515330843490451, guid: e7cc27e1ea5b1bb4f97ca7945745d711, type: 3}
   - speaker: 
-    text: "\uB2E4\uC2DC \uBE5B\uB09C\uB2E4"
-    portrait: {fileID: -5053287436955222781, guid: 0b08460751a40084b814a17171c0ca8b, type: 3}
+    text: "\uC2E0\uC774 \uC368 \uB0B4\uB824\uAC04 \uC774\uC57C\uAE30\uB294 \uC0DD\uBA85\uC744
+      \uC5BB\uC5C8\uACE0, \uC218\uB9CE\uC740 \uB3D9\uD654\uAC00 \uBAA8\uC5EC \uD558\uB098\uC758
+      \uC655\uAD6D\uC744 \uC774\uB8E8\uC5C8\uC2B5\uB2C8\uB2E4."
+    portrait: {fileID: 1077258650926278806, guid: 586abe8fdf440f64c8b813dc6e4915d9, type: 3}
+  - speaker: 
+    text: "\uADF8\uB807\uAC8C \uC624\uB79C \uC2DC\uAC04\uC774 \uD758\uB800\uC2B5\uB2C8\uB2E4.
+      \uB3D9\uD654 \uC18D \uC8FC\uBBFC\uB4E4\uC740 \uC800\uB9C8\uB2E4\uC758 \uC774\uC57C\uAE30\uB97C
+      \uC774\uC5B4\uAC00\uBA70 \uD3C9\uD654\uB85C\uC6B4 \uB098\uB0A0\uC744 \uBCF4\uB0C8\uC2B5\uB2C8\uB2E4."
+    portrait: {fileID: 4517659209424239956, guid: 0889dc9a55e6f2b4aa1a3d09909db240, type: 3}
+  - speaker: 
+    text: "\uADF8\uB9AC\uACE0 \uC774 \uBAA8\uB4E0 \uC774\uC57C\uAE30\uC640 \uC655\uAD6D\uC758
+      \uD3C9\uD654\uB97C \uC9C0\uD0A4\uAE30 \uC704\uD574, \uB3D9\uD654\uAD00\uB9AC\uAD6D\uC740
+      \uC624\uB298\uB3C4 \uC0AC\uAC74\uC0AC\uACE0\uB97C \uD574\uACB0\uD569\uB2C8\uB2E4."
+    portrait: {fileID: 6550116778279533504, guid: 779c705bc296fdd488f6dc872f78c0a2, type: 3}
   picture: {fileID: 1943766762}
   nameText: {fileID: 2042472241}
   bodyText: {fileID: 1297143533}
