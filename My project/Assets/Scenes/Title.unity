@@ -222,7 +222,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\uB3D9\uD654\uAD00\uB9AC\uAD6D \uC5B4\uCA4C\uACE0"
+  m_text: "\uB3D9\uD654\uAD00\uB9AC\uAD6D \uC0AC\uAC74\uD30C\uC77C:\r\n \uB3D9\uD654\uB9C8\uC744
+    \uC2E4\uC885\uC0AC\uAC74"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: b2ed2a08f45e59743acc4cf85346bc90, type: 2}
   m_sharedMaterial: {fileID: -8253730790206716469, guid: b2ed2a08f45e59743acc4cf85346bc90, type: 2}
@@ -338,7 +339,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: -196}
   m_SizeDelta: {x: 300, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1031298561
