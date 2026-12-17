@@ -9,12 +9,12 @@ public class Inventory : MonoBehaviour
     {
       keys += 1;
             GameData.keys = keys;
-      keyText.text = "열쇠 " + keys;
+      keyText.text = "자격의 돌 " + keys;
     }
 
     void Start()   
      {
             keys = GameData.keys;
-            keyText.text = "열쇠 " + keys;
+            keyText.text = "자격의 돌 " + keys;
      }
 }
