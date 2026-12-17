@@ -37262,7 +37262,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Door
   target: {fileID: 1826310986}
   prompt: {fileID: 1348098237}
-  dialogueBox: {fileID: 0}
+  dialogueBox: {fileID: 319162665}
   needKeys: 0
   lockedTalk: {fileID: 784897600}
 --- !u!58 &468169260
@@ -39394,7 +39394,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   prompt: {fileID: 0}
-  dialogueBox: {fileID: 0}
+  dialogueBox: {fileID: 319162665}
 --- !u!4 &784897601
 Transform:
   m_ObjectHideFlags: 0
@@ -75156,7 +75156,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Door
   target: {fileID: 1830268923}
   prompt: {fileID: 971446517}
-  dialogueBox: {fileID: 0}
+  dialogueBox: {fileID: 319162665}
   needKeys: 1
   lockedTalk: {fileID: 784897600}
 --- !u!58 &1376362450
@@ -77299,7 +77299,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Door
   target: {fileID: 468169261}
   prompt: {fileID: 113791373}
-  dialogueBox: {fileID: 0}
+  dialogueBox: {fileID: 319162665}
   needKeys: 0
   lockedTalk: {fileID: 784897600}
 --- !u!58 &1826310985
@@ -77386,7 +77386,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Door
   target: {fileID: 1376362448}
   prompt: {fileID: 476700898}
-  dialogueBox: {fileID: 0}
+  dialogueBox: {fileID: 319162665}
   needKeys: 1
   lockedTalk: {fileID: 784897600}
 --- !u!58 &1830268922
